@@ -1,6 +1,7 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](##Heading-2)
+1. [My Topic Heading 1](#Heading-1)
+2. [My Topic Heading 2](#Heading-2)
+3. [My Topic Heading 3](#Heading-3)
 
 # Heading 1
 
@@ -14,8 +15,15 @@ Here is my text.
 
 ## Heading 2
 
+![cute bunny](https://github.com/AndreB4/Markdown-Markdown-/assets/156458030/651a528c-89b4-46ef-bd26-484151877bf0)
 
 ### Heading 3
+
+<div align=“Center”>
+	<a href=“https://www.youtube.com/watch?v=JHm3kVMITmI”>
+		<img src=“https://www.instructionalsolutions.com/hubfs/how-to-become-a-technical-writer-beginners-guide.jpg” style=“width:100%;”>
+	</a>
+</div>
 
 Welcome to the Markdown-Markdown- wiki!
 
