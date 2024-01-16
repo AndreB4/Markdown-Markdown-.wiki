@@ -18,8 +18,12 @@ Here is my text.
 ![cute bunny](https://github.com/AndreB4/Markdown-Markdown-/assets/156458030/651a528c-89b4-46ef-bd26-484151877bf0)
 
 ### Heading 3
-<img src=“https://oldschool.runescape.wiki/images/thumb/Fighting_the_King_Black_Dragon.png/320px-Fighting_the_King_Black_Dragon.png?93e35">
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=JHm3kVMITmI">
+<img src="https://www.instructionalsolutions.com/hubfs/how-to-become-a-technical-writer-beginners-guide.jpg" style="width:100%;">
+</a>
+</div>
 
 Welcome to the Markdown-Markdown- wiki!
 
