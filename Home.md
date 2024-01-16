@@ -20,7 +20,7 @@ Here is my text.
 ### Heading 3
 
 <div align="left">
-<a href="https://www.youtube.com/watch?v=JHm3kVMITmI">
+<a href="https://www.youtube.com/watch?v=JHm3kVMITmI" target="_blank">
 <img src="https://www.instructionalsolutions.com/hubfs/how-to-become-a-technical-writer-beginners-guide.jpg" style="width:100%;">
 </a>
 </div>
