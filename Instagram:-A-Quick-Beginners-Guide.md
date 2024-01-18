@@ -1,11 +1,11 @@
 # Instagram: A Quick Beginner's Guide 
 
 ## Table of Contents
-1. [What is Instagram?](##What-is-Instagram?)
-2. [Downloading the Mobile App](##Downloading-the-Mobile-App)
-3. [Creating an Account](##Creating-an-Account)
-4. [Uploading a Photo or Video](##Uploading-a-Photo-or-Video)
-5. [Sharing Content](##Sharing-Content)
+1. [What is Instagram?](#What-is-Instagram?)
+2. [Downloading the Mobile App](#Downloading-the-Mobile-App)
+3. [Creating an Account](#Creating-an-Account)
+4. [Uploading a Photo or Video](#Uploading-a-Photo-or-Video)
+5. [Sharing Content](#2Sharing-Content)
 
 
 ## What is Instagram? 
