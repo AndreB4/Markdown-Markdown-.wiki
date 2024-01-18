@@ -1,15 +1,24 @@
-# Table of Contents
-1. [Concept: What is Instagram?](## Concept: What is Instagram?)
-2. [My topic subtitle] (#my-topic-subtitle)
+# Instagram: A Quick Beginner's Guide 
+
+## Table of Contents
+1. [What is Instagram?](##What-is-Instagram?)
+2. [Downloading the Mobile App](##Downloading-the-Mobile-App)
+3. [Creating an Account](##Creating-an-Account)
+4. [Uploading a Photo or Video](##Uploading-a-Photo-or-Video)
+5. [Sharing Content](##Sharing-Content)
 
 
-## Concept: What is Instagram? 
+## What is Instagram? 
+Instagram is a free social media platform that allows users to upload and share photos and videos with other users. Created by Meta Platforms, Inc., Instagram has accumulated billions of users from all over the world to connect and share content via the application.    
 
-### Summary 
-_In this section, briefly summarize the conceptual information you plan to provide. This should allow the user to understand what they will find on this page._
+This beginner's guide will provide you with a foundation for getting started with Instagram to navigate the application's various features. 
 
-### Detail Overview 
-_In this section, could you provide the details related to your concept information? This should allow the user to dive deep into understanding the concept. Use appropriate graphics or videos to explain the details._  
+## Downloading the Mobile App 
 
-### Examples 
-_ In this section, provide an example of the conceptual information you plan to provide. A specific example often helps your user better understand a concept._
+## Creating an Account 
+
+## Uploading a Photo or Video
+
+## Sharing Content 
+
+## [Instagram ](https://www.instagram.com/)
