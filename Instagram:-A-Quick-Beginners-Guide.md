@@ -9,11 +9,10 @@
 
 
 ## What is Instagram? 
-Instagram is a free social media platform that allows users to upload and share photos and videos with other users. Created by Meta Platforms, Inc., Instagram has accumulated billions of users worldwide to connect and share content via the application.    
-
-This beginner's guide will provide you with a foundation for getting started with Instagram to navigate the application's various features. 
+Instagram is a widely used social media app that allows users to share photos and videos with other users globally. Created by Meta Platforms, Inc., it has billions of users and can be downloaded on both iPhone and Android devices. Users can connect with family, friends, and other users on the platform to view, like, comment, and share content. This guide is intended for beginners and will help you get started with Instagram by showing you how to navigate the app's various features.
 
 ## Downloading the Mobile App 
+
 1. **Open** the app store on your mobile via the Google Play Store or App on Android and iOS, respectively. Use these links to guide you to the correct online store for your mobile device. 
 
 * [Google Play Store (for Andriod)](https://play.google.com/store/apps?hl=en_US&gl=US&pli=1)
@@ -30,6 +29,8 @@ This beginner's guide will provide you with a foundation for getting started wit
 
 
 ## Creating an Account 
+
+To create an Instagram account, you have two options. You can either download the mobile application or visit Instagram.com through your web browser. After selecting one of these options, you will be taken to the Instagram login page. From there, you will be given the choice to either sign in or sign up. If you don't already have an account, you will need to create one by following the instructions provided.
 
 ## Uploading a Photo or Video
 
