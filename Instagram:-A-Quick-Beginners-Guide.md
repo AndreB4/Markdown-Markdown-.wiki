@@ -24,7 +24,7 @@ This beginner's guide will provide you with a foundation for getting started wit
 
 3. **Select** the application and download it.
 
-> _*You may be prompted to use the Touch ID or Face ID to verify the application download.*_
+   __You may be prompted to use the Touch ID or Face ID to verify the application download.__
 
 4. Instagram will then begin to** download **onto your device. 
 
