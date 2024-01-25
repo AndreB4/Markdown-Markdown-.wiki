@@ -5,7 +5,7 @@
 2. [Downloading the Mobile App](#Downloading-the-Mobile-App)
 3. [Creating an Account](#Creating-an-Account)
 4. [Uploading a Photo or Video](#Uploading-a-Photo-or-Video)
-5. [Sharing Content](#2Sharing-Content)
+5. [Sharing Content](#Sharing-Content)
 
 
 ## What is Instagram? 
