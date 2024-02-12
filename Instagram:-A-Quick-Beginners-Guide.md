@@ -34,6 +34,15 @@ To create an Instagram account, you have two options. You can either download th
 
 ## Uploading a Photo or Video
 
+It is important to understand that social media applications, such as Instagram, are frequently updating their interface and user experience at a rapid pace. Despite the many updates and changes, the basic features of Instagram have remained largely consistent over time. There are three primary steps involved in posting to Instagram:
+
+1. What to post
+2. Adding Captions  
+3. Sharing 
+
+### Posting Pictures 
+### 
+
 ## Sharing Content 
 
 ## [Instagram ](https://www.instagram.com/)
