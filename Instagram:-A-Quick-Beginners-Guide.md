@@ -40,7 +40,7 @@ It is important to understand that social media applications, such as Instagram,
 2. Adding Captions  
 3. Sharing 
 
-### Posting Pictures 
+### Posting Pictures and Videos 
 ### 
 
 ## Sharing Content 
