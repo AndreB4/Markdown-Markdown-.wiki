@@ -9,7 +9,7 @@
 
 
 ## What is Instagram? 
-Instagram is a widely used social media app that allows users to share photos and videos with other users globally. Created by Meta Platforms, Inc., it has billions of users and can be downloaded on both iPhone and Android devices. Users can connect with family, friends, and other users on the platform to view, like, comment, and share content. This guide is intended for beginners and will help you get started with Instagram by showing you how to navigate the app's various features.
+Instagram is a widely used social media app that allows users to share photos and videos with other users globally. Created by Meta Platforms, Inc., it has billions of users and can be downloaded on iPhone and Android devices. Users can connect with family, friends, and other users on the platform to view, like, comment on, and share content. This guide is intended for beginners and will help them get started with Instagram by showing them how to navigate the app's various features.
 
 ## Downloading the Mobile App 
 
