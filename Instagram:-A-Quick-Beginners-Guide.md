@@ -15,9 +15,9 @@ Instagram is a widely used social media app that allows users to share photos an
 
 1. **Open** the app store on your mobile via the Google Play Store or App on Android and iOS, respectively. Use these links to guide you to the correct online store for your mobile device. 
 
-* [Google Play Store (for Andriod)](https://play.google.com/store/apps?hl=en_US&gl=US&pli=1)
+* [Google Play Store (for Andriod)](https://play.google.com/store/search?q=instagram&c=apps&hl=en_US&gl=US)
 
-* [App Store (for iPhone)](https://www.apple.com/app-store/)
+* [App Store (for iPhone)](https://apps.apple.com/us/app/instagram/id389801252)
 
 2. **Tap** the search bar and input "Instagram," then **press** the search icon. 
 
