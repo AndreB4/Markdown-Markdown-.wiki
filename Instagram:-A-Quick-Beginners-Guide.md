@@ -42,6 +42,8 @@ It is important to understand that social media applications, such as Instagram,
 
 ### Posting Pictures and Videos 
 
+
+
 ## Sharing Content 
 
 ## [Instagram ](https://www.instagram.com/)
