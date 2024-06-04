@@ -41,7 +41,6 @@ It is important to understand that social media applications, such as Instagram,
 3. Sharing 
 
 ### Posting Pictures and Videos 
-### 
 
 ## Sharing Content 
 
